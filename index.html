@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hygge Brew Café | Home</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="home">
+  <header class="site-header">
+    <nav class="nav">
+      <a href="index.html" class="nav__brand">
+        <span class="nav__mark" aria-hidden="true"></span>
+        <span class="nav__name">Hygge Brew</span>
+      </a>
+      <ul class="nav__links">
+        <li><a href="index.html" data-page="home">Home</a></li>
+        <li><a href="menu.html" data-page="menu">Menu</a></li>
+        <li><a href="visit.html" data-page="visit">Visit</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="shell hero__grid">
+        <div>
+          <p class="hero__eyebrow">Neighbourhood café</p>
+          <h1>Calm coffee, bright mornings.</h1>
+          <p class="hero__text">
+            A small corner café serving carefully brewed coffee, warm pastries, and a
+            quiet place to slow down for a moment.
+          </p>
+          <div class="hero__actions">
+            <a href="menu.html" class="btn btn--primary">View menu</a>
+            <a href="visit.html" class="btn btn--ghost">Plan your visit</a>
+          </div>
+          <div class="hero__meta">
+            <span>Open today 8:00 – 18:00</span>
+            <span>Leuven city centre</span>
+          </div>
+        </div>
+
+        <div class="hero__image-wrap">
+          <img src="images/cafe-hero.png" alt="Cozy interior of Hygge Brew café" />
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--soft">
+      <div class="shell">
+        <div class="section__header">
+          <p class="section__eyebrow">What we serve</p>
+          <h2 class="section__title">Coffee, pastries, and a bit of quiet.</h2>
+          <p class="section__copy">
+            Everything on our menu is simple, made with good ingredients, and served
+            without rushing you out the door.
+          </p>
+        </div>
+
+        <div class="highlights">
+          <article class="highlight-card">
+            <h3>Freshly roasted beans</h3>
+            <p>Espresso drinks made from seasonal beans, dialled in every morning.</p>
+          </article>
+          <article class="highlight-card">
+            <h3>Slow mornings</h3>
+            <p>Soft music, natural light, and enough space to read, write, or work.</p>
+          </article>
+          <article class="highlight-card">
+            <h3>Simple food</h3>
+            <p>Croissants, toast, and a small rotating selection of baked goods.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="shell story">
+        <div>
+          <p class="section__eyebrow">Our café</p>
+          <h2 class="section__title">Built for regulars, open to everyone.</h2>
+          <p class="section__copy">
+            Hygge Brew started as a small idea: a place where coffee is made with
+            attention and guests never feel rushed. We keep our menu focused so we can
+            spend time on the details that matter.
+          </p>
+        </div>
+        <div class="highlight-card">
+          <h3>What guests notice</h3>
+          <p>
+            Natural light, quiet corners, and baristas who remember your usual order.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Hygge Brew Café.</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

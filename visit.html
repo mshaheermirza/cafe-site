@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hygge Brew Café | Visit</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="visit">
+  <header class="site-header">
+    <nav class="nav">
+      <a href="index.html" class="nav__brand">
+        <span class="nav__mark" aria-hidden="true"></span>
+        <span class="nav__name">Hygge Brew</span>
+      </a>
+      <ul class="nav__links">
+        <li><a href="index.html" data-page="home">Home</a></li>
+        <li><a href="menu.html" data-page="menu">Menu</a></li>
+        <li><a href="visit.html" data-page="visit">Visit</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="visit-hero">
+      <div class="shell visit-layout">
+        <div class="visit-card">
+          <h2>Visit the café</h2>
+          <p>Tiensestraat 12</p>
+          <p>3000 Leuven, Belgium</p>
+          <div class="visit-meta">
+            <p>Open Monday–Friday 8:00 – 18:00</p>
+            <p>Saturday–Sunday 9:00 – 18:00</p>
+          </div>
+          <div class="visit-actions">
+            <a
+              href="https://maps.google.com"
+              target="_blank"
+              rel="noreferrer"
+              class="btn btn--primary"
+              >Get directions</a
+            >
+            <a href="tel:+3212345678" class="btn btn--ghost">Call the café</a>
+          </div>
+        </div>
+
+        <div class="visit-image">
+          <img src="images/cafe-hero.png" alt="Interior view of the café" />
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="shell">
+        <div class="form">
+          <h2 class="section__title">Say hello</h2>
+          <p class="section__copy">
+            Ask about group bookings, beans, or anything else. We’ll get back to you
+            within one business day.
+          </p>
+          <form>
+            <div class="form__row">
+              <label for="name">Name</label>
+              <input id="name" type="text" placeholder="Your name" />
+            </div>
+            <div class="form__row">
+              <label for="email">Email</label>
+              <input id="email" type="email" placeholder="you@example.com" />
+            </div>
+            <div class="form__row">
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                rows="4"
+                placeholder="Tell us what you’d like to know"
+              ></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary">Send message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Hygge Brew Café.</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

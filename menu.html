@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hygge Brew Café | Menu</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="menu">
+  <header class="site-header">
+    <nav class="nav">
+      <a href="index.html" class="nav__brand">
+        <span class="nav__mark" aria-hidden="true"></span>
+        <span class="nav__name">Hygge Brew</span>
+      </a>
+      <ul class="nav__links">
+        <li><a href="index.html" data-page="home">Home</a></li>
+        <li><a href="menu.html" data-page="menu">Menu</a></li>
+        <li><a href="visit.html" data-page="visit">Visit</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="menu-hero">
+      <div class="shell menu-grid">
+        <div class="menu-hero__text">
+          <p class="section__eyebrow">Menu</p>
+          <h1>Quiet coffee, simple food.</h1>
+          <p>
+            A short menu of espresso drinks, pour‑overs, and a few things that pair
+            well with coffee. Prices are in EUR and include service.
+          </p>
+        </div>
+        <div class="menu-hero__image">
+          <img src="images/latte-art.png" alt="Latte with rosetta art" />
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="shell">
+        <div class="menu-section">
+          <div class="menu-section__header">
+            <h2>Coffee</h2>
+            <span>Beans change seasonally</span>
+          </div>
+          <div class="menu-items">
+            <div class="menu-item">
+              <div>
+                <div class="menu-item__name">Espresso</div>
+                <div class="menu-item__desc">Single shot, small and bright.</div>
+              </div>
+              <div class="menu-item__price">€2.40</div>
+            </div>
+            <div class="menu-item">
+              <div>
+                <div class="menu-item__name">Americano</div>
+                <div class="menu-item__desc">Espresso with hot water.</div>
+              </div>
+              <div class="menu-item__price">€2.80</div>
+            </div>
+            <div class="menu-item">
+              <div>
+                <div class="menu-item__name">Latte</div>
+                <div class="menu-item__desc">Espresso with steamed milk.</div>
+              </div>
+              <div class="menu-item__price">€3.40</div>
+            </div>
+            <div class="menu-item">
+              <div>
+                <div class="menu-item__name">Cappuccino</div>
+                <div class="menu-item__desc">Equal parts espresso, milk, foam.</div>
+              </div>
+              <div class="menu-item__price">€3.20</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-section">
+          <div class="menu-section__header">
+            <h2>Tea & other</h2>
+            <span>Loose‑leaf teas and more</span>
+          </div>
+          <div class="menu-items">
+            <div class="menu-item">
+              <div>
+                <div class="menu-item__name">Loose‑leaf tea</div>
+                <div class="menu-item__desc">Green, black, or herbal.</div>
+              </div>
+              <div class="menu-item__price">€2.90</div>
+            </div>
+            <div class="menu-item">
+              <div>
+                <div class="menu-item__name">Hot chocolate</div>
+                <div class="menu-item__desc">Dark cocoa, steamed milk.</div>
+              </div>
+              <div class="menu-item__price">€3.40</div>
+            </div>
+            <div class="menu-item">
+              <div>
+                <div class="menu-item__name">Fresh orange juice</div>
+                <div class="menu-item__desc">Pressed to order.</div>
+              </div>
+              <div class="menu-item__price">€3.60</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-section">
+          <div class="menu-section__header">
+            <h2>Pastries & breakfast</h2>
+            <span>Baked fresh each morning</span>
+          </div>
+          <div class="menu-items">
+            <div class="menu-item">
+              <div>
+                <div class="menu-item__name">Butter croissant</div>
+                <div class="menu-item__desc">Flaky, light, baked in‑house.</div>
+              </div>
+              <div class="menu-item__price">€2.60</div>
+            </div>
+            <div class="menu-item">
+              <div>
+                <div class="menu-item__name">Almond croissant</div>
+                <div class="menu-item__desc">Filled with almond cream.</div>
+              </div>
+              <div class="menu-item__price">€3.10</div>
+            </div>
+            <div class="menu-item">
+              <div>
+                <div class="menu-item__name">Toast & jam</div>
+                <div class="menu-item__desc">Sourdough toast, seasonal jam.</div>
+              </div>
+              <div class="menu-item__price">€3.20</div>
+            </div>
+          </div>
+        </div>
+
+        <section class="section section--soft">
+          <div class="shell menu-strip">
+            <div class="menu-strip__image">
+              <img src="images/cappuccino-croissant.png" alt="Cappuccino and croissant" />
+            </div>
+            <div class="menu-strip__text">
+              <p class="section__eyebrow">Something sweet</p>
+              <h2 class="section__title">Pastries that like coffee.</h2>
+              <p class="section__copy">
+                A small selection of croissants and breakfast items baked fresh each morning,
+                meant to sit next to your cup.
+              </p>
+            </div>
+          </div>
+        </section>
+
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Hygge Brew Café.</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
